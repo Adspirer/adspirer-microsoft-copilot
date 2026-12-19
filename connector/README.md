@@ -9,6 +9,7 @@ This folder currently contains planning documentation only. No connector definit
 - Confirm the current Microsoft MCP connector packaging contract.
 - Prepare connector/OpenAPI definitions, authentication configuration, required metadata and icons, and public `intro.md` documentation.
 - Test the declared tools and their permission boundaries through Copilot Studio.
+- Declare `report_issue_to_adspirer` (a write: it files a report with Adspirer, never touches an ad account) and `my_adspirer_issues` (read-only) with the other top-level tools.
 - Prepare a reviewer account, setup instructions, sample prompts, and expected results. Keep credentials outside Git.
 - Complete Partner Center business verification and Microsoft 365 and Copilot program enrollment before public submission.
 
